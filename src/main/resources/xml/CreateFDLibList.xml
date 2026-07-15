@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CreateFDLibList version="2.0" xmlns="http://www.isapi.org/ver20/XMLSchema">
+    <CreateFDLib>
+        <name>${name}</name>
+        <thresholdValue>${thresholdValue}</thresholdValue>
+        <customInfo>${name}</customInfo>
+        <id>${customFaceLibID}</id>
+    </CreateFDLib>
+</CreateFDLibList>

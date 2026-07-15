@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FaceAppendData version="2.0" xmlns="http://www.hikvision.com/ver20/XMLSchema">
+    <bornTime>${bornTime}</bornTime>
+    <name>${name}</name>
+    <sex>${sex}</sex>
+    <province>${province}</province>
+    <city>${city}</city>
+    <certificateType>ID</certificateType>
+    <certificateNumber>${idNumber}</certificateNumber>
+    <phoneNumber>${phone}</phoneNumber>
+    <PersonInfoExtendList>
+        <PersonInfoExtend>
+            <id>1</id>
+            <enable>true</enable>
+            <name>TobeIdentity</name>
+            <value>true</value>
+        </PersonInfoExtend>
+    </PersonInfoExtendList>
+</FaceAppendData>

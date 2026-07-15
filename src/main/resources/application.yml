@@ -1,0 +1,40 @@
+server:
+  port: 8080
+  tomcat:
+    max-swallow-size: -1
+  servlet:
+    context-path: /faceContrast
+
+spring:
+  application:
+    name: FaceContrast
+  datasource:
+    #改为本地库
+#    url: jdbc:mysql://rm-bp1ja1fb58jot62ju4o.mysql.rds.aliyuncs.com:3306/cloud_labor?useUnicode=true&characterEncoding=utf8&autoReconnect=true&zeroDateTimeBehavior=convertToNull&transformedBitIsBoolean=true&useSSL=false
+#    username: labor
+#    password: N6#cG8)3M%
+    url: jdbc:mysql://localhost:3306/cloud_labor?useUnicode=true&characterEncoding=utf8&autoReconnect=true&zeroDateTimeBehavior=convertToNull&transformedBitIsBoolean=true&useSSL=false
+    username: root
+    password: 123456
+    driver-class-name: com.mysql.jdbc.Driver
+    hikari:
+      max-lifetime: 180000
+  jpa:
+     hibernate:
+       ddl-auto: update
+     show-sql: false
+     properties:
+       hibernate:
+         dialect: org.hibernate.dialect.MySQL8Dialect
+         format_sql: true
+
+
+logging:
+  path: d://FaceContrast//logs
+#图片临时存储
+pic_path: d://FaceContrast//pic//
+projectCode: LWGLPT
+projectName: 八三智科考勤项目
+laborUrl: http://192.168.10.33:7080/jeecg-boot
+
+
